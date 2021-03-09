@@ -4,7 +4,7 @@ Para Inscribir estudiantes al grupo de alternancia primero debemos ir al menú u
 
 En la parte superior encontraremos que en Inscripciones encontraremos dos botones le daremos click en "Agregar"
 
-![image](https://user-images.githubusercontent.com/48836540/110498336-39b4e080-80c5-11eb-87e8-08ca88b3dee1.png)
+![image](https://user-images.githubusercontent.com/48836540/110504380-1a20b680-80cb-11eb-8d10-3a80086c848c.png)
 
 En la parte inferior donde dice grupos damos click y nos aparecerá un listado donde seleccionamos la parte de "Alternancia"
 
