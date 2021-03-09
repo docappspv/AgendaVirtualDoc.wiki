@@ -1,0 +1,1 @@
+Para eliminar estudiantes al grupo de alternancia primero debemos irnos al menú del lado izquierdo en el modulo que dice "Editar sitio"
